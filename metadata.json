@@ -1,0 +1,6 @@
+{
+  "name": "Rich",
+  "description": "An interactive, satisfying cash counting game with beautiful high-fidelity Indian Rupee bank notes, realistic swiping physics, custom sound synth effects, and speed counting puzzles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

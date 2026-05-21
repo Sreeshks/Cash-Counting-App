@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- 1. Soft Ambient Drop Shadow under the entire Golden Coin -->
+    <path
+        android:pathData="M54,58m-29,0a29,29 0,1 1,58 0a29,29 0,1 1,-58 0"
+        android:fillColor="#4D000000" />
+        
+    <!-- 2. Solid Golden Coin Base with linear metallic gradient -->
+    <path
+        android:pathData="M54,54m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="26"
+                android:startY="26"
+                android:endX="82"
+                android:endY="82"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFF3C4" />
+                <item android:offset="0.4" android:color="#FFCA28" />
+                <item android:offset="1.0" android:color="#E65100" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- 3. Polished Inner Concentric Ring -->
+    <path
+        android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"
+        android:fillColor="#00000000"
+        android:strokeWidth="1.2"
+        android:strokeColor="#FFFFFF" />
+        
+    <!-- 4. Embossed Rim Detail -->
+    <path
+        android:pathData="M54,54m-27.5,0a27.5,27.5 0,1 1,55 0a27.5,27.5 0,1 1,-55 0"
+        android:fillColor="#00000000"
+        android:strokeWidth="1.0"
+        android:strokeColor="#FFE082" />
+        
+    <!-- 5. Embossed/Intaglio Rupee (₹) Symbol in White with soft dark outline or shadow -->
+    <!-- Rupee Shadow Layer -->
+    <group android:translateX="0" android:translateY="1.5">
+        <!-- Top Bar Shadow -->
+        <path
+            android:pathData="M44,37 L64,37"
+            android:strokeWidth="4.2"
+            android:strokeColor="#3F120624"
+            android:strokeLineCap="round" />
+        <!-- Middle Bar Shadow -->
+        <path
+            android:pathData="M44,44 L60,44"
+            android:strokeWidth="4.2"
+            android:strokeColor="#3F120624"
+            android:strokeLineCap="round" />
+        <!-- Spine and Loop Shadow -->
+        <path
+            android:pathData="M51,37 L51,51 C58,51 62,47 62,44 C62,41 58,37 51,37"
+            android:strokeWidth="4.2"
+            android:strokeColor="#3F120624"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:fillColor="#00000000" />
+        <!-- Leg Shadow -->
+        <path
+            android:pathData="M51,51 L61,66"
+            android:strokeWidth="4.2"
+            android:strokeColor="#3F120624"
+            android:strokeLineCap="round" />
+    </group>
+
+    <!-- Rupee Foreground Layer Inside Coin -->
+    <group>
+        <!-- Top Bar -->
+        <path
+            android:pathData="M44,37 L64,37"
+            android:strokeWidth="4.0"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round" />
+        <!-- Middle Bar -->
+        <path
+            android:pathData="M44,44 L60,44"
+            android:strokeWidth="4.0"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round" />
+        <!-- Spine and Loop -->
+        <path
+            android:pathData="M51,37 L51,51 C58,51 62,47 62,44 C62,41 58,37 51,37"
+            android:strokeWidth="4.0"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:fillColor="#00000000" />
+        <!-- Leg -->
+        <path
+            android:pathData="M51,51 L61,66"
+            android:strokeWidth="4.0"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round" />
+    </group>
+    
+    <!-- Decorative rich stars/diamonds for sparkle -->
+    <path
+        android:pathData="M37,30 L38,32 L40,33 L38,34 L37,36 L36,34 L34,33 L36,32 Z"
+        android:fillColor="#FFFDE7" />
+    <path
+        android:pathData="M72,70 L73,72 L75,73 L73,74 L72,76 L71,74 L69,73 L71,72 Z"
+        android:fillColor="#FFFDE7" />
+</vector>
